@@ -221,3 +221,65 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================================
+# AI Coding Agents
+# ==========================================
+
+# OpenAI Codex
+.codex/
+AGENTS.md
+
+# Anthropic Claude Code
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+
+# Google Gemini
+.gemini/
+GEMINI.md
+
+# Cursor
+.cursor/
+.cursorrules
+.cursorignore
+.cursorindexingignore
+
+# GitHub Copilot
+.github/copilot-instructions.md
+.github/instructions/
+.github/prompts/
+
+# Windsurf
+.windsurf/
+.windsurfrules
+
+# Cline / Roo Code
+.cline/
+.clinerules
+.roo/
+.roorules
+
+# Continue
+.continue/
+
+# Aider
+.aider*
+.aider/
+
+# Model Context Protocol (MCP)
+.mcp.json
+.mcp/
+
+# General AI-generated artifacts
+.ai/
+.chatgpt/
+.ai-cache/
+.ai-logs/
+
+# ==========================================
+# data and large files
+# ==========================================
+*.log
+*.h5
+*.hdf5
