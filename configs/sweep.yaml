@@ -1,0 +1,18 @@
+base: train.yaml
+study_name: ae_baseline
+metric: val_loss
+direction: minimize
+n_trials: 30
+
+search_space:
+  learning_rate:
+    type: float
+    low: 0.00001
+    high: 0.01
+    log: true
+  batch_size:
+    type: categorical
+    choices: [128, 256, 512]
+  latent_dim:
+    type: categorical
+    choices: [8, 16, 32, 64]

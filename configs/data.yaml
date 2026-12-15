@@ -1,0 +1,4 @@
+# Example filenames relative to JET_AD_DATA_ROOT.
+train: train.h5
+validation: validation.h5
+test: test.h5

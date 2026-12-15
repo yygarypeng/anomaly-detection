@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jet-ad"
+version = "0.1.0"
+description = "Neural network studies for jet anomaly detection in high-energy physics"
+readme = "README.md"
+requires-python = ">=3.10"
+# The NVIDIA container provides PyTorch, CUDA and cuDNN.
+dependencies = [
+    "h5py",
+    "matplotlib",
+    "numpy",
+    "optuna>=3",
+    "python-dotenv>=1",
+    "PyYAML>=6",
+    "scikit-learn",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+dev = [
+    "optuna-dashboard",
+    "pytest",
+    "ruff",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,7 @@
+data: data.yaml
+model: autoencoder
+seed: 42
+epochs: 50
+batch_size: 256
+learning_rate: 0.001
+latent_dim: 16
