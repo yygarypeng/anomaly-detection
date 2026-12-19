@@ -230,9 +230,6 @@ __marimo__/
 *.parquet
 
 # Run outputs, checkpoints and Optuna studies
-/outputs/*
-!/outputs/.gitkeep
-*.pt
 *.pth
 *.ckpt
 *.db
