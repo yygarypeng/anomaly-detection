@@ -1,0 +1,357 @@
+{
+  "model_path": "/root/anomaly-detection/outputs/models/sig_33to37_44_49_50_teacher_v2.pt",
+  "seed": 2330,
+  "seen_top1_acc": 0.5116778344139957,
+  "seen_top3_acc": 0.767512237575994,
+  "linear_probe": [
+    {
+      "observable": "MET",
+      "R2_raw": 0.5664250043434534,
+      "R2_log1p": 0.6986683742481739,
+      "Spearman_linear_pred": 0.8472050752789168,
+      "best_R2": 0.6986683742481739
+    },
+    {
+      "observable": "Phi_MET",
+      "R2_raw": 0.014207918875916214,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.11704664533675566,
+      "best_R2": 0.014207918875916214
+    },
+    {
+      "observable": "sin_Phi_MET",
+      "R2_raw": 0.02271627932593634,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.1467170308623019,
+      "best_R2": 0.02271627932593634
+    },
+    {
+      "observable": "cos_Phi_MET",
+      "R2_raw": 0.0018900433163856478,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.043152248133139996,
+      "best_R2": 0.0018900433163856478
+    },
+    {
+      "observable": "pT_lead",
+      "R2_raw": 0.4141723046065441,
+      "R2_log1p": 0.7147868812987356,
+      "Spearman_linear_pred": 0.871798148494878,
+      "best_R2": 0.7147868812987356
+    },
+    {
+      "observable": "HT_top5",
+      "R2_raw": 0.5049667945906622,
+      "R2_log1p": 0.7940309356039262,
+      "Spearman_linear_pred": 0.9182760238104637,
+      "best_R2": 0.7940309356039262
+    },
+    {
+      "observable": "HT",
+      "R2_raw": 0.6528985534262319,
+      "R2_log1p": 0.8460037910339462,
+      "Spearman_linear_pred": 0.9296368101239563,
+      "best_R2": 0.8460037910339462
+    },
+    {
+      "observable": "multiplicity",
+      "R2_raw": 0.7298058668530802,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.8512599940104957,
+      "best_R2": 0.7298058668530802
+    },
+    {
+      "observable": "N_mu",
+      "R2_raw": 0.09066969695509086,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.2903230554325707,
+      "best_R2": 0.09066969695509086
+    },
+    {
+      "observable": "N_e",
+      "R2_raw": 0.0506984313501615,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.2200220165830738,
+      "best_R2": 0.0506984313501615
+    },
+    {
+      "observable": "N_gamma",
+      "R2_raw": 0.6653861487817423,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.8301355758661626,
+      "best_R2": 0.6653861487817423
+    },
+    {
+      "observable": "N_ch_had",
+      "R2_raw": 0.6686839148254673,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.8146773877817355,
+      "best_R2": 0.6686839148254673
+    },
+    {
+      "observable": "N_neu_had",
+      "R2_raw": 0.570965126307597,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.7585641671274369,
+      "best_R2": 0.570965126307597
+    },
+    {
+      "observable": "max_abs_D0",
+      "R2_raw": 0.07778583850521126,
+      "R2_log1p": 0.21062803791165863,
+      "Spearman_linear_pred": 0.38650033601461603,
+      "best_R2": 0.21062803791165863
+    },
+    {
+      "observable": "mean_abs_Eta",
+      "R2_raw": 0.5479023845416277,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.7254658237177426,
+      "best_R2": 0.5479023845416277
+    }
+  ],
+  "offline_ad_auc": [
+    {
+      "unseen_process": "HH_4b",
+      "n_events": 19984,
+      "Global_Mahal": 0.5175129916654964,
+      "Class42_MinMahal": 0.6460895918140002,
+      "GMM_K16_NLL": 0.5644766474937752,
+      "Latent_AE_MSE": 0.6361143340414621,
+      "MSP_1_minus_pmax": 0.6829762118013962
+    },
+    {
+      "unseen_process": "HH_bbWW",
+      "n_events": 17967,
+      "Global_Mahal": 0.4791583695267587,
+      "Class42_MinMahal": 0.5392189935858274,
+      "GMM_K16_NLL": 0.5668146220166143,
+      "Latent_AE_MSE": 0.5338632092337972,
+      "MSP_1_minus_pmax": 0.5301239788845657
+    },
+    {
+      "unseen_process": "HH_bbZZ",
+      "n_events": 17912,
+      "Global_Mahal": 0.4583308426830925,
+      "Class42_MinMahal": 0.5608302155323687,
+      "GMM_K16_NLL": 0.5410411150758256,
+      "Latent_AE_MSE": 0.5016163648031504,
+      "MSP_1_minus_pmax": 0.6069777609037252
+    },
+    {
+      "unseen_process": "HH_bbgammagamma",
+      "n_events": 19990,
+      "Global_Mahal": 0.663894856941894,
+      "Class42_MinMahal": 0.7225675431156141,
+      "GMM_K16_NLL": 0.7765258866279237,
+      "Latent_AE_MSE": 0.7560530896510607,
+      "MSP_1_minus_pmax": 0.667755756241078
+    },
+    {
+      "unseen_process": "HH_bbtautau",
+      "n_events": 19990,
+      "Global_Mahal": 0.7328511495323848,
+      "Class42_MinMahal": 0.8030080289644668,
+      "GMM_K16_NLL": 0.8091599253948533,
+      "Latent_AE_MSE": 0.6597666241413535,
+      "MSP_1_minus_pmax": 0.5319237241998653
+    },
+    {
+      "unseen_process": "minbias",
+      "n_events": 1000000,
+      "Global_Mahal": 0.44918522907834196,
+      "Class42_MinMahal": 0.2753445592765263,
+      "GMM_K16_NLL": 0.1408215177600266,
+      "Latent_AE_MSE": 0.22289668106162921,
+      "MSP_1_minus_pmax": 0.286403826866825
+    },
+    {
+      "unseen_process": "tttt_incl",
+      "n_events": 20000,
+      "Global_Mahal": 0.5457398909047575,
+      "Class42_MinMahal": 0.4827154493813964,
+      "GMM_K16_NLL": 0.5593159805932528,
+      "Latent_AE_MSE": 0.46982840872978615,
+      "MSP_1_minus_pmax": 0.44958209787154135
+    },
+    {
+      "unseen_process": "upsilon_to_leptons",
+      "n_events": 250000,
+      "Global_Mahal": 0.5996525054782352,
+      "Class42_MinMahal": 0.38478658469416505,
+      "GMM_K16_NLL": 0.27215969297326964,
+      "Latent_AE_MSE": 0.2990079511328427,
+      "MSP_1_minus_pmax": 0.4948460330644171
+    }
+  ],
+  "offline_ad_flag_rates": [
+    {
+      "scorer": "GMM_K16_NLL",
+      "unseen_process": "HH_4b",
+      "TPR@1%FPR_%": 2.7772217774219374,
+      "TPR@5%FPR_%": 9.177341873498799,
+      "TPR@10%FPR_%": 15.117093674939952
+    },
+    {
+      "scorer": "GMM_K16_NLL",
+      "unseen_process": "HH_bbWW",
+      "TPR@1%FPR_%": 0.7346802471197195,
+      "TPR@5%FPR_%": 4.280069015417154,
+      "TPR@10%FPR_%": 9.333778594089164
+    },
+    {
+      "scorer": "GMM_K16_NLL",
+      "unseen_process": "HH_bbZZ",
+      "TPR@1%FPR_%": 0.9714158106297454,
+      "TPR@5%FPR_%": 5.0803930326038405,
+      "TPR@10%FPR_%": 10.439928539526575
+    },
+    {
+      "scorer": "GMM_K16_NLL",
+      "unseen_process": "HH_bbgammagamma",
+      "TPR@1%FPR_%": 9.404702351175589,
+      "TPR@5%FPR_%": 24.752376188094047,
+      "TPR@10%FPR_%": 37.48374187093547
+    },
+    {
+      "scorer": "GMM_K16_NLL",
+      "unseen_process": "HH_bbtautau",
+      "TPR@1%FPR_%": 1.9409704852426213,
+      "TPR@5%FPR_%": 14.777388694347174,
+      "TPR@10%FPR_%": 32.73136568284142
+    },
+    {
+      "scorer": "GMM_K16_NLL",
+      "unseen_process": "minbias",
+      "TPR@1%FPR_%": 0.38830000000000003,
+      "TPR@5%FPR_%": 1.4111,
+      "TPR@10%FPR_%": 2.6090999999999998
+    },
+    {
+      "scorer": "GMM_K16_NLL",
+      "unseen_process": "tttt_incl",
+      "TPR@1%FPR_%": 0.585,
+      "TPR@5%FPR_%": 4.0,
+      "TPR@10%FPR_%": 9.295
+    },
+    {
+      "scorer": "GMM_K16_NLL",
+      "unseen_process": "upsilon_to_leptons",
+      "TPR@1%FPR_%": 0.7412,
+      "TPR@5%FPR_%": 3.9587999999999997,
+      "TPR@10%FPR_%": 8.2068
+    },
+    {
+      "scorer": "Class42_MinMahal",
+      "unseen_process": "HH_4b",
+      "TPR@1%FPR_%": 2.2918334667734186,
+      "TPR@5%FPR_%": 11.10888710968775,
+      "TPR@10%FPR_%": 20.5564451561249
+    },
+    {
+      "scorer": "Class42_MinMahal",
+      "unseen_process": "HH_bbWW",
+      "TPR@1%FPR_%": 0.8793899927645127,
+      "TPR@5%FPR_%": 4.591751544498247,
+      "TPR@10%FPR_%": 9.784605109367172
+    },
+    {
+      "scorer": "Class42_MinMahal",
+      "unseen_process": "HH_bbZZ",
+      "TPR@1%FPR_%": 1.6301920500223315,
+      "TPR@5%FPR_%": 7.815989280928987,
+      "TPR@10%FPR_%": 14.537740062527915
+    },
+    {
+      "scorer": "Class42_MinMahal",
+      "unseen_process": "HH_bbgammagamma",
+      "TPR@1%FPR_%": 7.658829414707354,
+      "TPR@5%FPR_%": 18.28914457228614,
+      "TPR@10%FPR_%": 28.25912956478239
+    },
+    {
+      "scorer": "Class42_MinMahal",
+      "unseen_process": "HH_bbtautau",
+      "TPR@1%FPR_%": 3.3666833416708357,
+      "TPR@5%FPR_%": 20.240120060030016,
+      "TPR@10%FPR_%": 38.72936468234117
+    },
+    {
+      "scorer": "Class42_MinMahal",
+      "unseen_process": "minbias",
+      "TPR@1%FPR_%": 1.2364,
+      "TPR@5%FPR_%": 4.0152,
+      "TPR@10%FPR_%": 6.3795
+    },
+    {
+      "scorer": "Class42_MinMahal",
+      "unseen_process": "tttt_incl",
+      "TPR@1%FPR_%": 0.65,
+      "TPR@5%FPR_%": 3.8150000000000004,
+      "TPR@10%FPR_%": 7.735
+    },
+    {
+      "scorer": "Class42_MinMahal",
+      "unseen_process": "upsilon_to_leptons",
+      "TPR@1%FPR_%": 5.914,
+      "TPR@5%FPR_%": 11.2716,
+      "TPR@10%FPR_%": 14.641599999999999
+    },
+    {
+      "scorer": "Latent_AE_MSE",
+      "unseen_process": "HH_4b",
+      "TPR@1%FPR_%": 2.151721377101681,
+      "TPR@5%FPR_%": 11.223979183346678,
+      "TPR@10%FPR_%": 20.40632506004804
+    },
+    {
+      "scorer": "Latent_AE_MSE",
+      "unseen_process": "HH_bbWW",
+      "TPR@1%FPR_%": 0.6511938554015695,
+      "TPR@5%FPR_%": 4.2522402181777705,
+      "TPR@10%FPR_%": 9.450659542494574
+    },
+    {
+      "scorer": "Latent_AE_MSE",
+      "unseen_process": "HH_bbZZ",
+      "TPR@1%FPR_%": 0.43546225993747206,
+      "TPR@5%FPR_%": 3.0147387226440374,
+      "TPR@10%FPR_%": 6.911567664135775
+    },
+    {
+      "scorer": "Latent_AE_MSE",
+      "unseen_process": "HH_bbgammagamma",
+      "TPR@1%FPR_%": 7.133566783391696,
+      "TPR@5%FPR_%": 22.64632316158079,
+      "TPR@10%FPR_%": 35.652826413206604
+    },
+    {
+      "scorer": "Latent_AE_MSE",
+      "unseen_process": "HH_bbtautau",
+      "TPR@1%FPR_%": 2.2011005502751377,
+      "TPR@5%FPR_%": 10.830415207603803,
+      "TPR@10%FPR_%": 20.07503751875938
+    },
+    {
+      "scorer": "Latent_AE_MSE",
+      "unseen_process": "minbias",
+      "TPR@1%FPR_%": 0.41190000000000004,
+      "TPR@5%FPR_%": 1.4893,
+      "TPR@10%FPR_%": 2.7214
+    },
+    {
+      "scorer": "Latent_AE_MSE",
+      "unseen_process": "tttt_incl",
+      "TPR@1%FPR_%": 0.095,
+      "TPR@5%FPR_%": 1.455,
+      "TPR@10%FPR_%": 4.1000000000000005
+    },
+    {
+      "scorer": "Latent_AE_MSE",
+      "unseen_process": "upsilon_to_leptons",
+      "TPR@1%FPR_%": 0.7512,
+      "TPR@5%FPR_%": 4.2860000000000005,
+      "TPR@10%FPR_%": 7.7688
+    }
+  ]
+}
