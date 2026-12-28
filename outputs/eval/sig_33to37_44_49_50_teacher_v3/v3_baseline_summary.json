@@ -1,0 +1,360 @@
+{
+  "model_path": "/root/anomaly-detection/outputs/models/sig_33to37_44_49_50_teacher_v3.pt",
+  "seed": 2330,
+  "seen_top1_acc": 0.5474453213729197,
+  "seen_macro_top1_acc": 0.4114535119683864,
+  "seen_top3_acc": 0.7986248413313183,
+  "seen_5cat_acc": 0.7120418470027644,
+  "zt_mean_abs_offdiag_r": 0.010406569476121572,
+  "linear_probe": [
+    {
+      "observable": "MET",
+      "R2_raw": 0.5492859442553855,
+      "R2_log1p": 0.6471728978780775,
+      "Spearman_linear_pred": 0.8094051430871062,
+      "best_R2": 0.6471728978780775
+    },
+    {
+      "observable": "Phi_MET",
+      "R2_raw": 0.00033728203629201925,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.019785758019660923,
+      "best_R2": 0.00033728203629201925
+    },
+    {
+      "observable": "sin_Phi_MET",
+      "R2_raw": 0.00035388485608578435,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.018986256575669904,
+      "best_R2": 0.00035388485608578435
+    },
+    {
+      "observable": "cos_Phi_MET",
+      "R2_raw": 0.001158439099460118,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.03276711323288172,
+      "best_R2": 0.001158439099460118
+    },
+    {
+      "observable": "pT_lead",
+      "R2_raw": 0.36012809732564577,
+      "R2_log1p": 0.6786216719318281,
+      "Spearman_linear_pred": 0.8480976977748539,
+      "best_R2": 0.6786216719318281
+    },
+    {
+      "observable": "HT_top5",
+      "R2_raw": 0.435666620779267,
+      "R2_log1p": 0.7539465254389954,
+      "Spearman_linear_pred": 0.8956795433791241,
+      "best_R2": 0.7539465254389954
+    },
+    {
+      "observable": "HT",
+      "R2_raw": 0.6013291525124176,
+      "R2_log1p": 0.8012861993146495,
+      "Spearman_linear_pred": 0.9018195058136413,
+      "best_R2": 0.8012861993146495
+    },
+    {
+      "observable": "multiplicity",
+      "R2_raw": 0.6072616839371843,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.7654055479671793,
+      "best_R2": 0.6072616839371843
+    },
+    {
+      "observable": "N_mu",
+      "R2_raw": 0.14682959459963507,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.3780863658301985,
+      "best_R2": 0.14682959459963507
+    },
+    {
+      "observable": "N_e",
+      "R2_raw": 0.07620515782580228,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.27117737262754144,
+      "best_R2": 0.07620515782580228
+    },
+    {
+      "observable": "N_gamma",
+      "R2_raw": 0.6328434845986488,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.8035306930403007,
+      "best_R2": 0.6328434845986488
+    },
+    {
+      "observable": "N_ch_had",
+      "R2_raw": 0.5241245495233497,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.7099585322955354,
+      "best_R2": 0.5241245495233497
+    },
+    {
+      "observable": "N_neu_had",
+      "R2_raw": 0.498297621292913,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.6994092430527388,
+      "best_R2": 0.498297621292913
+    },
+    {
+      "observable": "max_abs_D0",
+      "R2_raw": 0.0636888393226539,
+      "R2_log1p": 0.18494400029367886,
+      "Spearman_linear_pred": 0.3459871816625852,
+      "best_R2": 0.18494400029367886
+    },
+    {
+      "observable": "mean_abs_Eta",
+      "R2_raw": 0.4756795788426371,
+      "R2_log1p": NaN,
+      "Spearman_linear_pred": 0.6694208489165494,
+      "best_R2": 0.4756795788426371
+    }
+  ],
+  "offline_ad_auc": [
+    {
+      "unseen_process": "HH_4b",
+      "n_events": 19984,
+      "Global_Mahal": 0.6432309772357635,
+      "Class42_MinMahal": 0.7425570090182374,
+      "GMM_K16_NLL": 0.7412618423064212,
+      "Latent_AE_MSE": 0.7994930444236218,
+      "MSP_1_minus_pmax": 0.6328386976320911
+    },
+    {
+      "unseen_process": "HH_bbWW",
+      "n_events": 17967,
+      "Global_Mahal": 0.5370262154304728,
+      "Class42_MinMahal": 0.5764855979724429,
+      "GMM_K16_NLL": 0.6254069135768958,
+      "Latent_AE_MSE": 0.562497675850132,
+      "MSP_1_minus_pmax": 0.5071026599829942
+    },
+    {
+      "unseen_process": "HH_bbZZ",
+      "n_events": 17912,
+      "Global_Mahal": 0.5258292941527312,
+      "Class42_MinMahal": 0.6147022919473522,
+      "GMM_K16_NLL": 0.6386595501005479,
+      "Latent_AE_MSE": 0.6360581816310237,
+      "MSP_1_minus_pmax": 0.600467340049461
+    },
+    {
+      "unseen_process": "HH_bbgammagamma",
+      "n_events": 19990,
+      "Global_Mahal": 0.706415745700479,
+      "Class42_MinMahal": 0.731541098629513,
+      "GMM_K16_NLL": 0.8279886661626024,
+      "Latent_AE_MSE": 0.7120405242958914,
+      "MSP_1_minus_pmax": 0.6263714494817196
+    },
+    {
+      "unseen_process": "HH_bbtautau",
+      "n_events": 19990,
+      "Global_Mahal": 0.7810940574146032,
+      "Class42_MinMahal": 0.8395720260586753,
+      "GMM_K16_NLL": 0.8602930814230215,
+      "Latent_AE_MSE": 0.8310612124785896,
+      "MSP_1_minus_pmax": 0.47980953920484226
+    },
+    {
+      "unseen_process": "minbias",
+      "n_events": 1000000,
+      "Global_Mahal": 0.5138692937067104,
+      "Class42_MinMahal": 0.2710606913121042,
+      "GMM_K16_NLL": 0.1258793468008118,
+      "Latent_AE_MSE": 0.21029451604830382,
+      "MSP_1_minus_pmax": 0.30732675591880515
+    },
+    {
+      "unseen_process": "tttt_incl",
+      "n_events": 20000,
+      "Global_Mahal": 0.6181404891049207,
+      "Class42_MinMahal": 0.5223568221541707,
+      "GMM_K16_NLL": 0.5825086863611085,
+      "Latent_AE_MSE": 0.5078256478545685,
+      "MSP_1_minus_pmax": 0.4484576185205515
+    },
+    {
+      "unseen_process": "upsilon_to_leptons",
+      "n_events": 250000,
+      "Global_Mahal": 0.4287273560600042,
+      "Class42_MinMahal": 0.3570624379265765,
+      "GMM_K16_NLL": 0.25246525372498324,
+      "Latent_AE_MSE": 0.2345589728146645,
+      "MSP_1_minus_pmax": 0.5161262750312371
+    }
+  ],
+  "offline_ad_flag_rates": [
+    {
+      "scorer": "GMM_K16_NLL",
+      "unseen_process": "HH_4b",
+      "TPR@1%FPR_%": 3.828062449959968,
+      "TPR@5%FPR_%": 17.934347477982385,
+      "TPR@10%FPR_%": 31.450160128102482
+    },
+    {
+      "scorer": "GMM_K16_NLL",
+      "unseen_process": "HH_bbWW",
+      "TPR@1%FPR_%": 2.2040407413591585,
+      "TPR@5%FPR_%": 8.27071853954472,
+      "TPR@10%FPR_%": 14.643513107363502
+    },
+    {
+      "scorer": "GMM_K16_NLL",
+      "unseen_process": "HH_bbZZ",
+      "TPR@1%FPR_%": 1.9149173738276015,
+      "TPR@5%FPR_%": 8.597588209021884,
+      "TPR@10%FPR_%": 16.837874050915588
+    },
+    {
+      "scorer": "GMM_K16_NLL",
+      "unseen_process": "HH_bbgammagamma",
+      "TPR@1%FPR_%": 15.512756378189094,
+      "TPR@5%FPR_%": 37.59379689844922,
+      "TPR@10%FPR_%": 51.06553276638319
+    },
+    {
+      "scorer": "GMM_K16_NLL",
+      "unseen_process": "HH_bbtautau",
+      "TPR@1%FPR_%": 7.903951975987994,
+      "TPR@5%FPR_%": 30.7703851925963,
+      "TPR@10%FPR_%": 50.34517258629315
+    },
+    {
+      "scorer": "GMM_K16_NLL",
+      "unseen_process": "minbias",
+      "TPR@1%FPR_%": 1.2748000000000002,
+      "TPR@5%FPR_%": 2.5997,
+      "TPR@10%FPR_%": 3.6672000000000002
+    },
+    {
+      "scorer": "GMM_K16_NLL",
+      "unseen_process": "tttt_incl",
+      "TPR@1%FPR_%": 1.46,
+      "TPR@5%FPR_%": 9.1,
+      "TPR@10%FPR_%": 15.61
+    },
+    {
+      "scorer": "GMM_K16_NLL",
+      "unseen_process": "upsilon_to_leptons",
+      "TPR@1%FPR_%": 0.348,
+      "TPR@5%FPR_%": 3.0324,
+      "TPR@10%FPR_%": 8.708
+    },
+    {
+      "scorer": "Class42_MinMahal",
+      "unseen_process": "HH_4b",
+      "TPR@1%FPR_%": 3.232586068855084,
+      "TPR@5%FPR_%": 19.170336269015213,
+      "TPR@10%FPR_%": 33.80704563650921
+    },
+    {
+      "scorer": "Class42_MinMahal",
+      "unseen_process": "HH_bbWW",
+      "TPR@1%FPR_%": 1.335782267490399,
+      "TPR@5%FPR_%": 6.506372794567819,
+      "TPR@10%FPR_%": 12.589747871097012
+    },
+    {
+      "scorer": "Class42_MinMahal",
+      "unseen_process": "HH_bbZZ",
+      "TPR@1%FPR_%": 2.6016078606520767,
+      "TPR@5%FPR_%": 11.673738276016078,
+      "TPR@10%FPR_%": 19.958686913800804
+    },
+    {
+      "scorer": "Class42_MinMahal",
+      "unseen_process": "HH_bbgammagamma",
+      "TPR@1%FPR_%": 11.305652826413207,
+      "TPR@5%FPR_%": 23.03151575787894,
+      "TPR@10%FPR_%": 33.60180090045022
+    },
+    {
+      "scorer": "Class42_MinMahal",
+      "unseen_process": "HH_bbtautau",
+      "TPR@1%FPR_%": 4.582291145572786,
+      "TPR@5%FPR_%": 27.19859929964982,
+      "TPR@10%FPR_%": 47.5287643821911
+    },
+    {
+      "scorer": "Class42_MinMahal",
+      "unseen_process": "minbias",
+      "TPR@1%FPR_%": 1.2435,
+      "TPR@5%FPR_%": 2.6952,
+      "TPR@10%FPR_%": 4.4058
+    },
+    {
+      "scorer": "Class42_MinMahal",
+      "unseen_process": "tttt_incl",
+      "TPR@1%FPR_%": 0.46499999999999997,
+      "TPR@5%FPR_%": 3.35,
+      "TPR@10%FPR_%": 8.14
+    },
+    {
+      "scorer": "Class42_MinMahal",
+      "unseen_process": "upsilon_to_leptons",
+      "TPR@1%FPR_%": 1.5575999999999999,
+      "TPR@5%FPR_%": 5.8776,
+      "TPR@10%FPR_%": 9.9256
+    },
+    {
+      "scorer": "Latent_AE_MSE",
+      "unseen_process": "HH_4b",
+      "TPR@1%FPR_%": 11.809447558046438,
+      "TPR@5%FPR_%": 35.57345876701361,
+      "TPR@10%FPR_%": 48.894115292233785
+    },
+    {
+      "scorer": "Latent_AE_MSE",
+      "unseen_process": "HH_bbWW",
+      "TPR@1%FPR_%": 0.4341292369343797,
+      "TPR@5%FPR_%": 3.7457561084209936,
+      "TPR@10%FPR_%": 9.094450937830468
+    },
+    {
+      "scorer": "Latent_AE_MSE",
+      "unseen_process": "HH_bbZZ",
+      "TPR@1%FPR_%": 2.0265743635551585,
+      "TPR@5%FPR_%": 10.551585529254131,
+      "TPR@10%FPR_%": 19.534390352836088
+    },
+    {
+      "scorer": "Latent_AE_MSE",
+      "unseen_process": "HH_bbgammagamma",
+      "TPR@1%FPR_%": 10.150075037518759,
+      "TPR@5%FPR_%": 19.544772386193095,
+      "TPR@10%FPR_%": 28.76438219109555
+    },
+    {
+      "scorer": "Latent_AE_MSE",
+      "unseen_process": "HH_bbtautau",
+      "TPR@1%FPR_%": 4.052026013006503,
+      "TPR@5%FPR_%": 25.147573786893446,
+      "TPR@10%FPR_%": 45.07753876938469
+    },
+    {
+      "scorer": "Latent_AE_MSE",
+      "unseen_process": "minbias",
+      "TPR@1%FPR_%": 0.054900000000000004,
+      "TPR@5%FPR_%": 0.5394,
+      "TPR@10%FPR_%": 1.207
+    },
+    {
+      "scorer": "Latent_AE_MSE",
+      "unseen_process": "tttt_incl",
+      "TPR@1%FPR_%": 0.32,
+      "TPR@5%FPR_%": 2.165,
+      "TPR@10%FPR_%": 5.535
+    },
+    {
+      "scorer": "Latent_AE_MSE",
+      "unseen_process": "upsilon_to_leptons",
+      "TPR@1%FPR_%": 0.06,
+      "TPR@5%FPR_%": 0.5664,
+      "TPR@10%FPR_%": 1.864
+    }
+  ]
+}
